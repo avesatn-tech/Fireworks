@@ -60,3 +60,7 @@ h1{margin:17px 0 12px;font-family:'Playfair Display',Georgia,serif;font-size:cla
   .footer .star{margin-bottom:5px}
   .envelope.open .letter{transform:translateY(-78px)}
 }
+
+.winter-scene{width:min(680px,100%);height:clamp(210px,31vh,310px);margin:8px auto 0;opacity:.9;pointer-events:none}
+.winter-scene svg{display:block;width:100%;height:100%;overflow:visible}
+@media(max-height:760px){.winter-scene{height:clamp(72px,13vh,105px);margin:2px auto 0;opacity:.68}}
