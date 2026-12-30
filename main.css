@@ -31,3 +31,15 @@ h1{margin:17px 0 12px;font-family:'Playfair Display',Georgia,serif;font-size:cla
 @keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(4px)}}@keyframes arrive{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
 @media(max-height:760px){.intro{margin-top:42px}.envelope{height:205px}.envelope.open .letter{transform:translateY(-105px)}.ornament{margin:18px auto 20px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+@media(max-height:760px){
+  .page{padding:14px 16px 12px}
+  .intro{margin-top:24px}
+  h1{margin:10px 0 7px;font-size:clamp(36px,7vw,58px)}
+  .subtitle{font-size:13px;line-height:1.5}
+  .ornament{margin:14px auto 16px}
+  .envelope{height:168px}
+  .envelope.open .letter{transform:translateY(-88px)}
+  .tap-hint{margin-top:12px}
+  .footer{padding-top:20px}
+}
