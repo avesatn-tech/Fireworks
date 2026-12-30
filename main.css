@@ -43,3 +43,20 @@ h1{margin:17px 0 12px;font-family:'Playfair Display',Georgia,serif;font-size:cla
   .tap-hint{margin-top:12px}
   .footer{padding-top:20px}
 }
+
+@media(max-height:760px){
+  html,body{height:100%;min-height:0;overflow:hidden}
+  .page{height:100vh;height:100svh;min-height:0;overflow:hidden;padding:12px 14px 10px}
+  .topline{flex:none}
+  main{flex:1;min-height:0}
+  .intro{margin-top:14px}
+  .eyebrow{margin:6px 0}
+  h1{margin:7px 0 5px;font-size:clamp(34px,7vw,52px);line-height:.98}
+  .subtitle{font-size:12px;line-height:1.4}
+  .ornament{margin:10px auto 12px}
+  .envelope{height:150px}
+  .tap-hint{margin-top:9px}
+  .footer{position:absolute;right:14px;bottom:10px;left:14px;margin:0;padding:0}
+  .footer .star{margin-bottom:5px}
+  .envelope.open .letter{transform:translateY(-78px)}
+}
