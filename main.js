@@ -4,7 +4,7 @@
   function toggleEnvelope() {
     const isOpen = envelope.classList.toggle('open');
     envelope.setAttribute('aria-expanded', String(isOpen));
-    hint.textContent = isOpen ? 'ещё одно маленькое чудо ✨' : 'нажми, чтобы открыть →';
+    hint.hidden = isOpen;
   }
   envelope.addEventListener('click', toggleEnvelope);
   envelope.addEventListener('keydown', (event) => {
